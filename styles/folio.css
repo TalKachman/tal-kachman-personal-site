@@ -95,7 +95,7 @@ a:hover { color: var(--ink); }
   color: var(--soft);
 }
 .location { font: italic 1rem/1.45 var(--serif); }
-.contact { font: .9375rem/1.5 var(--sans); overflow-wrap: anywhere; }
+.contact { font: .8125rem/1.5 ui-monospace, monospace; overflow-wrap: anywhere; }
 
 .cover { padding-block: 1.5rem 3.5rem; }
 .frontispiece { display: grid; }
