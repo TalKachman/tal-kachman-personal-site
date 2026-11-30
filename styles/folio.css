@@ -1,3 +1,5 @@
+@import url("masthead.css");
+
 /* The public folio. Archived pages retain their original stylesheet. */
 :root {
   color-scheme: dark;
@@ -46,46 +48,9 @@ a:hover { color: var(--ink); }
   display: flex;
   flex-direction: column;
 }
-.masthead, .masthead nav, .colophon { display: flex; align-items: center; }
-.masthead {
-  justify-content: space-between;
-  flex-wrap: wrap;
-  column-gap: 1.5rem;
-  padding-block: 1.4rem;
-  border-bottom: 1px solid var(--rule);
-}
-.signature { font: 400 2rem/1.2 var(--serif); color: var(--ink); }
-.masthead nav { gap: 1.5rem; }
-.masthead nav a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--soft);
-  font-size: .9375rem;
-  text-decoration: none;
-}
-.masthead nav :is(a[aria-current], a:hover) {
-  color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: .4em;
-}
-.theme-toggle {
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
-  padding: 0;
-  margin-inline-end: -.6rem;
-  color: var(--soft);
-  background: none;
-  border: 0;
-  font: 1.4rem/1 Georgia, serif;
-  cursor: pointer;
-}
-.theme-toggle img { filter: invert(1); }
-[data-theme="light"] .theme-toggle img { filter: none; }
-.theme-toggle:hover { outline: 1px solid var(--rule); outline-offset: -5px; }
 .colophon {
+  display: flex;
+  align-items: center;
   margin-top: auto;
   border-top: 1px solid var(--rule);
   justify-content: space-between;
@@ -125,7 +90,6 @@ a:hover { color: var(--ink); }
 .margin-note { margin-top: 1.25rem; font-size: .9375rem; color: var(--soft); }
 .rss-link { display: inline-block; margin-top: .65rem; }
 
-.masthead .signature { text-decoration: none; }
 .interior {
   width: min(100%, 60rem);
   margin-inline: auto;
@@ -187,17 +151,12 @@ a:hover { color: var(--ink); }
 
 @media (max-width: 46rem) {
   .folio { width: calc(100% - 2.5rem); }
-  .masthead { padding-block: .9rem; gap: .25rem 1rem; }
-  .masthead nav { gap: 1rem; }
-  .signature { font-size: 1.6rem; }
   .frontispiece img { height: auto; aspect-ratio: 3 / 2; }
   .cover-line { font-size: 2rem; }
   .interior { padding-block: 2.25rem 3rem; }
   .biography, .index-row { column-gap: 2rem; }
 }
 @media (max-width: 34rem) {
-  .masthead nav { flex-basis: 100%; }
-  .theme-toggle { margin-inline-start: auto; }
   .cover { padding-block: 1.2rem 2.5rem; }
   .opening { padding-top: 1.3rem; }
   .prose { font-size: 1.2rem; }

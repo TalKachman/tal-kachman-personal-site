@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Series — Field Coordinates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@300;400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+  <script src="../scripts/theme.js"></script>
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+
+  <header class="masthead">
+    <a href="../index.html" class="signature">Tal Kachman</a>
+    <nav aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../about.html">About</a>
+      <a href="index.html" aria-current="location">Gallery</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden><img src="../assets/icons/contrast.svg" alt="" width="20" height="20"></button>
+    </nav>
+  </header>
+  <nav class="gallery-nav" aria-label="Photography">
+    <a href="index.html">Field Coordinates</a>
+    <a href="albums.html" aria-current="location">Series</a>
+    <a href="explore.html">Explore</a>
+    <a href="map.html">Atlas</a>
+  </nav>
+
+  <main>
+    <section class="album-head wrap" id="album-head">
+      <a href="albums.html" class="back-link">&larr; All collections</a>
+      <span class="section-label">Archive / photographic series</span>
+      <h1 class="display" id="album-title">Loading…</h1>
+      <div class="meta">
+        <span id="album-dates"></span>
+        <span id="album-count"></span>
+      </div>
+      <p class="description" id="album-description"></p>
+    </section>
+
+    <section class="section wrap" style="padding-top:0;">
+      <div class="masonry" id="album-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Field Coordinates © Tal Kachman</span>
+      <span>Photographs made between places</span>
+      <a href="../index.html">talkachman.com</a>
+    </div>
+  </footer>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/places.js"></script>
+  <script src="scripts/gallery.js"></script>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const slug = params.get("album");
+    const album = getAlbum(slug);
+    const grid = document.getElementById("album-grid");
+
+    if (!album) {
+      document.getElementById("album-title").textContent = "Collection not found";
+      document.getElementById("album-description").textContent =
+        "That collection doesn't exist yet. Head back and pick one from the list.";
+      renderMasonryGrid(grid, []);
+    } else {
+      document.title = `${album.title} — Field Coordinates`;
+      document.getElementById("page-title").textContent = `${album.title} — Field Coordinates`;
+      document.getElementById("album-title").textContent = album.title;
+      document.getElementById("album-dates").textContent = album.dates;
+      document.getElementById("album-count").textContent = `${album.photos.length} photos`;
+      document.getElementById("album-description").textContent = album.description;
+
+      renderMasonryGrid(grid, album.photos);
+    }
+  </script>
+  <script src="../scripts/analytics.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+@import url("../../styles/masthead.css");
+
+.masthead, .gallery-nav {
+  width: min(calc(100% - 6rem), 73rem);
+  margin-inline: auto;
+  font-family: system-ui, sans-serif;
+  font-weight: 400;
+}
+.masthead {
+  --soft: var(--ink-dim);
+  --rule: var(--line-strong);
+  --green: var(--accent);
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+.gallery-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .25rem 1.25rem;
+  padding-block: .5rem;
+  font-size: .9375rem;
+}
+.gallery-nav a { padding-block: .4rem; color: var(--ink-dim); }
+.gallery-nav a:first-child { margin-right: auto; font: italic 1.25rem/1.4 var(--serif); }
+.gallery-nav :is(a[aria-current], a:hover) { color: var(--ink); text-decoration: underline; text-underline-offset: .3em; }
+@media (max-width: 46rem) {
+  .masthead, .gallery-nav { width: calc(100% - 2.5rem); }
+  .gallery-nav { column-gap: .8rem; }
+}

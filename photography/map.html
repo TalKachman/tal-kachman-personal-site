@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas — Field Coordinates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@300;400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+  <script src="../scripts/theme.js"></script>
+  <link rel="stylesheet" href="styles/main.css?v=atlas-raster-1" />
+  <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+
+  <header class="masthead">
+    <a href="../index.html" class="signature">Tal Kachman</a>
+    <nav aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../about.html">About</a>
+      <a href="index.html" aria-current="location">Gallery</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden><img src="../assets/icons/contrast.svg" alt="" width="20" height="20"></button>
+    </nav>
+  </header>
+  <nav class="gallery-nav" aria-label="Photography">
+    <a href="index.html">Field Coordinates</a>
+    <a href="albums.html">Series</a>
+    <a href="explore.html">Explore</a>
+    <a href="map.html" aria-current="page">Atlas</a>
+  </nav>
+
+  <main>
+    <section class="album-head wrap">
+      <span class="section-label">Archive / geographic index</span>
+      <h1 class="display">Atlas</h1>
+      <p class="description">Hover a place for a preview, click it to read the notes and open its collection.</p>
+    </section>
+
+    <section class="wrap" style="padding-bottom: clamp(3rem, 7vw, 5.5rem);">
+      <div class="world-map glass" id="world-map"></div>
+      <p class="map-caption">Scroll or pinch to zoom, drag to pan.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Field Coordinates © Tal Kachman</span>
+      <span>Photographs made between places</span>
+      <a href="../index.html">talkachman.com</a>
+    </div>
+  </footer>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/places.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+  <script src="scripts/map.js?v=atlas-raster-1"></script>
+  <script src="../scripts/analytics.js"></script>
+</body>
+</html>

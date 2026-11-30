@@ -1,0 +1,55 @@
+.masthead, .masthead nav { display: flex; align-items: center; }
+.masthead {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  column-gap: 1.5rem;
+  padding-block: 1.4rem;
+  border-bottom: 1px solid var(--rule);
+}
+.masthead .signature { text-decoration: none; font: 400 2rem/1.2 var(--serif); color: var(--ink); }
+.masthead nav { flex-wrap: wrap; gap: 1.5rem; }
+.masthead nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--soft);
+  font-size: .9375rem;
+  text-decoration: none;
+}
+.masthead nav :is(a[aria-current], a:hover) {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: .4em;
+}
+.masthead .theme-toggle {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  margin-inline-end: -.6rem;
+  color: var(--soft);
+  background: none;
+  border: 0;
+  font: 1.4rem/1 Georgia, serif;
+  cursor: pointer;
+}
+.masthead .theme-toggle img { filter: invert(1); }
+[data-theme="light"] .masthead .theme-toggle img { filter: none; }
+.masthead .theme-toggle:hover { outline: 1px solid var(--rule); outline-offset: -5px; }
+
+.masthead [hidden] { display: none; }
+.masthead :focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+
+@media (max-width: 46rem) {
+  .masthead { padding-block: .9rem; gap: .25rem 1rem; }
+  .masthead nav { gap: 1rem; }
+  .masthead .signature { font-size: 1.6rem; }
+}
+@media (max-width: 34rem) {
+  .masthead nav { flex-basis: 100%; }
+  .masthead .theme-toggle { margin-inline-start: auto; }
+}
+@media (max-width: 23rem) {
+  .masthead nav { gap: .5rem; }
+}

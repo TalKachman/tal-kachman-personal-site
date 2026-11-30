@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore — Field Coordinates</title>
+  <meta name="description" content="Explore Tal Kachman's photographic archive by series, place, and tag." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@300;400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+  <script src="../scripts/theme.js"></script>
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+  <header class="masthead">
+    <a href="../index.html" class="signature">Tal Kachman</a>
+    <nav aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../about.html">About</a>
+      <a href="index.html" aria-current="location">Gallery</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden><img src="../assets/icons/contrast.svg" alt="" width="20" height="20"></button>
+    </nav>
+  </header>
+  <nav class="gallery-nav" aria-label="Photography">
+    <a href="index.html">Field Coordinates</a>
+    <a href="albums.html">Series</a>
+    <a href="explore.html" aria-current="page">Explore</a>
+    <a href="map.html">Atlas</a>
+  </nav>
+
+  <main>
+    <section class="album-head wrap">
+      <span class="section-label">Archive / all paths through it</span>
+      <h1 class="display">Explore</h1>
+      <p class="description">A photograph can belong to several stories at once. Browse the archive by series, place, or the details that connect otherwise distant frames.</p>
+    </section>
+
+    <section class="place-stories-section wrap" aria-labelledby="place-stories-title">
+      <div class="story-section-head">
+        <h2 class="display" id="place-stories-title">Stories by place</h2>
+        <a class="quiet-link" href="map.html">Open the atlas →</a>
+      </div>
+      <div class="place-stories" id="place-stories"></div>
+    </section>
+
+    <section class="explore-tools wrap" aria-label="Archive filters">
+      <div class="explore-search">
+        <label for="archive-search">Search the archive</label>
+        <input id="archive-search" type="search" placeholder="Caption, place, tag, or series" autocomplete="off">
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Series</span>
+        <div class="filter-options" id="collection-filters"></div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Places</span>
+        <div class="filter-options" id="place-filters"></div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Tags</span>
+        <div class="filter-options tag-options" id="tag-filters"></div>
+      </div>
+
+      <div class="explore-summary">
+        <span id="result-count"></span>
+        <button id="clear-filters" type="button">Clear view</button>
+      </div>
+    </section>
+
+    <section class="section wrap explore-results" aria-live="polite">
+      <div class="masonry" id="explore-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Field Coordinates © Tal Kachman</span>
+      <span>Photographs made between places</span>
+      <a href="../index.html">talkachman.com</a>
+    </div>
+  </footer>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/places.js"></script>
+  <script src="scripts/gallery.js"></script>
+  <script src="scripts/explore.js"></script>
+  <script src="../scripts/analytics.js"></script>
+</body>
+</html>

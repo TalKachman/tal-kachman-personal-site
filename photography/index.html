@@ -1,33 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Field Coordinates: Photography by Tal Kachman</title>
-  <link rel="canonical" href="https://talkachman.com/photography/">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Field Coordinates — Photography by Tal Kachman</title>
+  <meta name="description" content="Field Coordinates is Tal Kachman's photographic archive of transit, tables, street light, and the margins between plans." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@300;400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
   <script src="../scripts/theme.js"></script>
-  <link rel="stylesheet" href="../styles/folio.css">
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/site.css">
+  <link rel="canonical" href="https://talkachman.com/photography/">
 </head>
 <body>
-  <div class="folio">
-    <header class="masthead">
-      <a href="../index.html" class="signature">Tal Kachman</a>
-      <nav aria-label="Main">
-        <a href="../index.html">Home</a>
-        <a href="../blog.html">Blog</a>
-        <a href="../about.html">About</a>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden><img src="../assets/icons/contrast.svg" alt="" width="20" height="20"></button>
-      </nav>
-    </header>
-    <main class="interior">
-      <h1>Field Coordinates</h1>
-      <p class="prose">Photography archive, coming soon.</p>
-    </main>
-    <footer class="colophon">
-      <span class="location">Second star from the right, straight till morning</span>
-      <code class="contact">echo ubmlbdinbo@dfsfcsojub.dpn | tr '[b-{]' '[a-z]'</code>
-    </footer>
-  </div>
+  <a class="skip-link" href="#recent">Skip to photographs</a>
+
+  <header class="masthead">
+    <a href="../index.html" class="signature">Tal Kachman</a>
+    <nav aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../about.html">About</a>
+      <a href="index.html" aria-current="page">Gallery</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden><img src="../assets/icons/contrast.svg" alt="" width="20" height="20"></button>
+    </nav>
+  </header>
+  <nav class="gallery-nav" aria-label="Photography">
+    <a href="index.html" aria-current="page">Field Coordinates</a>
+    <a href="albums.html">Series</a>
+    <a href="explore.html">Explore</a>
+    <a href="map.html">Atlas</a>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-content wrap">
+      <div class="hero-copy">
+        <div class="hero-kicker">Photographic archive · roll 001—ongoing</div>
+        <h1 class="display">Evidence of<br><em>being there.</em></h1>
+        <p>Photographs from walks, wrong turns, long tables, late trains, and places I still cannot pronounce.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#recent">Enter the archive <span>↓</span></a>
+          <a class="quiet-link" href="map.html">Browse by place</a>
+        </div>
+      </div>
+
+      <figure class="hero-frame">
+        <img src="assets/photos/library/2026-field-2508.jpg" alt="A photograph from Tal Kachman's archive">
+      </figure>
+
+      <aside class="hero-index" aria-label="Archive overview">
+        <span class="index-title">Archive index</span>
+        <dl>
+          <div><dt>Series</dt><dd>05</dd></div>
+          <div><dt>Frames</dt><dd>24</dd></div>
+          <div><dt>Places</dt><dd>05+</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section class="archive-note wrap">
+      <span class="note-index">00.1</span>
+      <p>I am less interested in landmarks than in the evidence around them—the light before dinner, the station after midnight, the edge of the frame where something nearly disappeared.</p>
+      <span class="note-signoff">— field note, undated</span>
+    </section>
+
+    <section class="section wrap" id="recent">
+      <div class="section-head">
+        <div>
+          <span class="section-label">Selected records</span>
+          <h2 class="display">Recent frames</h2>
+        </div>
+        <p class="section-note">An edit from across the archive. Open any frame for the quiet version.</p>
+      </div>
+      <div class="masonry" id="featured-grid"></div>
+    </section>
+
+    <section class="section series-section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Four ways of looking</span>
+            <h2 class="display">Photographic series</h2>
+          </div>
+          <p class="section-note"><a href="albums.html">Complete series index →</a></p>
+        </div>
+        <div class="collections-grid" id="collections-grid"></div>
+      </div>
+    </section>
+
+    <section class="coordinates-cta wrap">
+      <div>
+        <span class="section-label">Geographic index</span>
+        <h2 class="display">Every photograph happened somewhere.</h2>
+      </div>
+      <a href="map.html">
+        <span class="coordinate-orbit" aria-hidden="true"></span>
+        Open the atlas
+        <small>5 places · more pending</small>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Field Coordinates © Tal Kachman</span>
+      <span>Photographs made between places</span>
+      <a href="../index.html">talkachman.com</a>
+    </div>
+  </footer>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/places.js"></script>
+  <script src="scripts/gallery.js"></script>
+  <script>
+    const featured = featuredPhotos();
+    renderMasonryGrid(document.getElementById("featured-grid"), featured.length ? featured : allPhotos().slice(0, 8));
+    renderCollectionsGrid(document.getElementById("collections-grid"), ALBUMS);
+  </script>
   <script src="../scripts/analytics.js"></script>
 </body>
 </html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Place — Field Coordinates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@300;400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+  <script src="../scripts/theme.js"></script>
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+
+  <header class="masthead">
+    <a href="../index.html" class="signature">Tal Kachman</a>
+    <nav aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../about.html">About</a>
+      <a href="index.html" aria-current="location">Gallery</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden><img src="../assets/icons/contrast.svg" alt="" width="20" height="20"></button>
+    </nav>
+  </header>
+  <nav class="gallery-nav" aria-label="Photography">
+    <a href="index.html">Field Coordinates</a>
+    <a href="albums.html">Series</a>
+    <a href="explore.html">Explore</a>
+    <a href="map.html" aria-current="location">Atlas</a>
+  </nav>
+
+  <main>
+    <section class="album-head wrap" id="place-head">
+      <a href="map.html" class="back-link">&larr; Back to map</a>
+      <span class="section-label">Atlas / field location</span>
+      <h1 class="display" id="place-name">Loading…</h1>
+      <p class="description" id="place-blurb"></p>
+    </section>
+
+    <section class="wrap place-body" id="place-body" style="display:none;">
+      <p class="place-note" id="place-note"></p>
+      <div class="place-stats" id="place-stats"></div>
+      <div class="masonry" id="place-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Field Coordinates © Tal Kachman</span>
+      <span>Photographs made between places</span>
+      <a href="../index.html">talkachman.com</a>
+    </div>
+  </footer>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/places.js"></script>
+  <script src="scripts/gallery.js"></script>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const place = getPlace(params.get("place"));
+
+    if (!place) {
+      document.getElementById("place-name").textContent = "Place not found";
+      document.getElementById("place-blurb").textContent =
+        "That place isn't on the map yet. Head back and pick one from the pins.";
+    } else {
+      document.title = `${place.name} — Field Coordinates`;
+      document.getElementById("page-title").textContent = `${place.name} — Field Coordinates`;
+      document.getElementById("place-name").textContent = place.name;
+      document.getElementById("place-blurb").textContent = place.blurb;
+
+      document.getElementById("place-note").textContent = place.note;
+      const photos = photosForPlace(place.slug);
+      document.getElementById("place-stats").textContent =
+        `${photos.length} photographs · ${new Set(photos.flatMap((photo) => photo.collections)).size} series`;
+      renderMasonryGrid(document.getElementById("place-grid"), photos);
+
+      document.getElementById("place-body").style.display = "block";
+    }
+  </script>
+  <script src="../scripts/analytics.js"></script>
+</body>
+</html>
