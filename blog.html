@@ -9,28 +9,23 @@
   <link rel="canonical" href="https://talkachman.com/blog.html" />
   <link rel="alternate" type="application/rss+xml" title="Tal Kachman — Blog" href="https://talkachman.com/rss.xml" />
   <script src="scripts/theme.js"></script>
-  <link rel="stylesheet" href="styles/style.css" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
-    rel="stylesheet">
+  <link rel="stylesheet" href="styles/folio.css" />
 </head>
 
 <body>
-  <div class="container">
-    <header>
-      <nav>
-        <a href="/">Home</a>
-        <a href="blog.html" class="active">Blog</a>
+  <div class="folio">
+    <header class="masthead">
+      <a href="index.html" class="signature">Tal Kachman</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="blog.html" aria-current="page">Blog</a>
         <a href="about.html">About</a>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">Theme</button>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden><img src="assets/icons/contrast.svg" alt="" width="20" height="20"></button>
       </nav>
     </header>
 
-    <main class="page-stack">
-      <section class="page-intro">
-        <span class="section-label">Notes</span>
-        <h1>Blog</h1>
-      </section>
+    <main class="interior">
+      <h1>Blog</h1>
 
       <section class="blog-tools" aria-label="Blog search and filters" hidden>
         <label class="search-label" for="post-search">Search notes</label>
@@ -44,13 +39,12 @@
         </div>
       </section>
 
-      <section class="sticky-posts" aria-label="Sticky things">
-        <span class="section-label">Sticky Things</span>
+      <section class="index-row" aria-labelledby="sticky-heading">
+        <h2 class="index-label" id="sticky-heading">Sticky Things</h2>
         <article class="post-preview pinned sticky-feature" data-post data-tags="papers physics computer-science notes" data-date="Sticky">
-          <span class="post-number" aria-hidden="true">01</span>
           <div class="post-copy">
             <span class="post-date">Reading list</span>
-            <h2><a href="papers-that-influenced-me.html">Papers That Influenced Me</a></h2>
+            <h3><a href="papers-that-influenced-me.html">Papers That Influenced Me</a></h3>
             <p>A running list of the papers that influenced me.</p>
             <div class="post-tags">
               <span>Papers</span>
@@ -58,7 +52,6 @@
               <span>Computer Science</span>
             </div>
           </div>
-          <a class="post-arrow" href="papers-that-influenced-me.html" aria-label="Read Papers That Influenced Me">&#8599;</a>
         </article>
         <!--
         <article class="post-preview pinned sticky-feature" data-post data-tags="notes atlas travel" data-date="Sticky">
@@ -122,11 +115,9 @@
       </section>
     </main>
 
-    <footer>
-      <div class="footer-content">
-        <span class="location">Second star from the right, straight till morning</span>
-        <span class="contact">echo ubm.lbdinbo@sv.om| tr '[b-{]' '[a-z]'</span>
-      </div>
+    <footer class="colophon">
+      <span class="location">Second star from the right, straight till morning</span>
+      <span class="contact">echo ubm.lbdinbo@sv.om| tr '[b-{]' '[a-z]'</span>
     </footer>
   </div>
   <script src="scripts/blog.js"></script>
