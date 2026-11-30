@@ -19,7 +19,8 @@
   function updateToggle(toggle) {
     const currentTheme = root.dataset.theme;
     const nextTheme = currentTheme === 'light' ? 'dark' : 'light';
-    toggle.textContent = nextTheme === 'light' ? 'Light' : 'Dark';
+    toggle.hidden = false;
+    toggle.title = `Switch to ${nextTheme} theme`;
     toggle.setAttribute('aria-label', `Switch to ${nextTheme} theme`);
   }
 

@@ -1,0 +1,156 @@
+/* The public folio. Archived pages retain their original stylesheet. */
+:root {
+  color-scheme: dark;
+  --paper: #181c1b;
+  --ink: #f0eee5;
+  --soft: #b7bcb3;
+  --green: #b6cfb4;
+  --rule: #454d47;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: system-ui, sans-serif;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --paper: #f7f4ec;
+  --ink: #222923;
+  --soft: #5a625a;
+  --green: #455f49;
+  --rule: #c7cbbf;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.6 var(--sans);
+}
+h1, h2, p, figure, ul { margin: 0; }
+h1, h2 { font-family: var(--serif); font-weight: 400; }
+a {
+  color: var(--green);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
+a:hover { color: var(--ink); }
+:where(a, button, input):focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+::selection { background: var(--green); color: var(--paper); }
+[hidden] { display: none !important; }
+
+.folio {
+  width: min(calc(100% - 6rem), 73rem);
+  min-height: 100vh;
+  min-height: 100svh;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+}
+.masthead, .masthead nav, .colophon { display: flex; align-items: center; }
+.masthead {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  column-gap: 1.5rem;
+  padding-block: 1.4rem;
+  border-bottom: 1px solid var(--rule);
+}
+.signature { font: 400 2rem/1.2 var(--serif); color: var(--ink); }
+.masthead nav { gap: 1.5rem; }
+.masthead nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--soft);
+  font-size: .9375rem;
+  text-decoration: none;
+}
+.masthead nav :is(a[aria-current], a:hover) {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: .4em;
+}
+.theme-toggle {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  margin-inline-end: -.6rem;
+  color: var(--soft);
+  background: none;
+  border: 0;
+  font: 1.4rem/1 Georgia, serif;
+  cursor: pointer;
+}
+.theme-toggle img { filter: invert(1); }
+[data-theme="light"] .theme-toggle img { filter: none; }
+.theme-toggle:hover { outline: 1px solid var(--rule); outline-offset: -5px; }
+.colophon {
+  margin-top: auto;
+  border-top: 1px solid var(--rule);
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 2rem;
+  padding-block: 1.4rem 2rem;
+  color: var(--soft);
+}
+.location { font: italic 1rem/1.45 var(--serif); }
+.contact { font: .8125rem/1.5 ui-monospace, monospace; overflow-wrap: anywhere; }
+
+.cover { padding-block: 1.5rem 3.5rem; }
+.frontispiece { display: grid; }
+.frontispiece figure, .cover-line { grid-area: 1 / 1; }
+.frontispiece img {
+  display: block;
+  width: 100%;
+  height: clamp(20rem, 47svh, 34rem);
+  object-fit: cover;
+  object-position: 50% 64%;
+}
+.frontispiece figcaption {
+  color: var(--soft);
+  font: italic .9375rem/1.5 var(--serif);
+  text-align: right;
+  padding-top: .625rem;
+}
+.cover-line {
+  align-self: end;
+  justify-self: start;
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: .95rem 1.7rem 0 0;
+  background: var(--paper);
+  font: 400 2.85rem/1.05 var(--serif);
+}
+.cover-line i { color: var(--green); }
+.opening {
+  display: grid;
+  grid-template-columns: minmax(0, 62ch) minmax(14rem, 17rem);
+  justify-content: space-between;
+  align-items: start;
+  gap: 3rem;
+  padding-top: 2rem;
+}
+.prose { font: 1.35rem/1.55 var(--serif); text-wrap: pretty; }
+.margin-note { font-size: .9375rem; color: var(--soft); }
+.rss-link { display: inline-block; margin-top: .65rem; }
+
+@media (max-width: 46rem) {
+  .folio { width: calc(100% - 2.5rem); }
+  .masthead { padding-block: .9rem; gap: .25rem 1rem; }
+  .masthead nav { gap: 1rem; }
+  .signature { font-size: 1.6rem; }
+  .frontispiece img { height: auto; aspect-ratio: 3 / 2; }
+  .cover-line { font-size: 2rem; padding: .6rem 1rem 0 0; }
+  .opening { grid-template-columns: 1fr; gap: 1.25rem; }
+  .margin-note { max-width: 40ch; }
+}
+@media (max-width: 34rem) {
+  .cover { padding-block: 1.2rem 2.5rem; }
+  .frontispiece { display: flex; flex-direction: column; gap: 1rem; }
+  .cover-line { font-size: 2.4rem; padding: 0; align-self: start; }
+  .opening { padding-top: 1.3rem; }
+  .prose { font-size: 1.2rem; }
+  .colophon { align-items: start; flex-direction: column; }
+}
