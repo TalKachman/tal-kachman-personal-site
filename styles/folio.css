@@ -123,9 +123,15 @@ a:hover { color: var(--ink); }
 .paper-list li:last-child a { padding-bottom: 0; }
 .paper-list a:hover, .paper-list a:focus-visible { color: var(--link); text-decoration: underline; }
 .post-date, .post-tags { color: var(--soft); font-size: .875rem; }
+.post-link {
+  margin-top: .65rem;
+  align-items: center;
+  color: var(--ink);
+  text-decoration: none;
+}
+.post-link img { display: block; width: 100%; height: auto; border-radius: 5px; }
 .post-copy h3 { font: 400 2rem/1.2 var(--serif); margin: .4rem 0 .65rem; }
-.post-copy h3 a { color: var(--ink); text-decoration-color: var(--rule); }
-.post-copy h3 a:hover { text-decoration-color: currentColor; }
+.post-link:is(:hover, :focus-visible) h3 { color: var(--mark); text-decoration: underline 1px; text-underline-offset: .2em; }
 .post-copy p { font: 1.15rem/1.55 var(--serif); }
 .post-tags { gap: 0; margin-top: 1rem; }
 .post-tags span:not(:last-child)::after { content: ","; margin-right: .4em; }
