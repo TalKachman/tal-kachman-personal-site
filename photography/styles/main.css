@@ -316,8 +316,7 @@ button { font: inherit; }
 
 .hero-frame img {
   width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
+  aspect-ratio: auto 2 / 3;
   filter: saturate(.82) contrast(1.05);
 }
 
