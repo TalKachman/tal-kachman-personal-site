@@ -3,22 +3,24 @@
 /* The public folio. Archived pages retain their original stylesheet. */
 :root {
   color-scheme: dark;
-  --paper: #181c1b;
-  --ink: #f0eee5;
-  --soft: #b7bcb3;
-  --green: #b6cfb4;
-  --rule: #454d47;
-  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --paper: #101622;
+  --ink: #f8f3e8;
+  --soft: #b5becb;
+  --link: #a9c7ee;
+  --mark: #ff977c;
+  --rule: #3a4250;
+  --serif: "Folio Newsreader", Georgia, serif;
   --sans: system-ui, sans-serif;
 }
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --paper: #f7f4ec;
-  --ink: #222923;
-  --soft: #5a625a;
-  --green: #455f49;
-  --rule: #c7cbbf;
+  --paper: #fcfaf4;
+  --ink: #172440;
+  --soft: #535b69;
+  --link: #264978;
+  --mark: #ac3822;
+  --rule: #cbcbd0;
 }
 
 * { box-sizing: border-box; }
@@ -31,13 +33,13 @@ body {
 h1, h2, p, figure, ul { margin: 0; }
 h1, h2 { font-family: var(--serif); font-weight: 400; }
 a {
-  color: var(--green);
+  color: var(--link);
   text-decoration-thickness: 1px;
   text-underline-offset: .2em;
 }
 a:hover { color: var(--ink); }
-:where(a, button, input):focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
-::selection { background: var(--green); color: var(--paper); }
+:where(a, button, input):focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+::selection { background: var(--link); color: var(--paper); }
 [hidden] { display: none !important; }
 
 .folio {
@@ -82,7 +84,7 @@ a:hover { color: var(--ink); }
   font: 400 2.4rem/1.15 var(--serif);
   text-wrap: balance;
 }
-.cover-line i { color: var(--green); }
+.cover-line i { color: var(--link); }
 .opening {
   padding-top: 1.5rem;
 }
@@ -103,7 +105,7 @@ a:hover { color: var(--ink); }
 }
 .about-lead p {
   margin-top: 1.75rem;
-  color: var(--green);
+  color: var(--link);
   font: 1.5rem/1.38 var(--serif);
   text-wrap: pretty;
 }
@@ -120,7 +122,7 @@ a:hover { color: var(--ink); }
 }
 .links-section + .links-section { border: 0; padding-top: 0; margin-top: .55rem; }
 .links-section h2 { min-width: 4rem; }
-.links-section h2, .index-label { color: var(--green); font: italic 1.2rem/1.5 var(--serif); }
+.links-section h2, .index-label { color: var(--link); font: italic 1.2rem/1.5 var(--serif); }
 .link-items, .post-tags { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
 .link-items a { font-size: .9375rem; }
 .interior > h1 { margin-bottom: 2.25rem; }
@@ -140,7 +142,7 @@ a:hover { color: var(--ink); }
 }
 .paper-list li:first-child a { padding-top: 0; }
 .paper-list li:last-child a { padding-bottom: 0; }
-.paper-list a:hover, .paper-list a:focus-visible { color: var(--green); text-decoration: underline; }
+.paper-list a:hover, .paper-list a:focus-visible { color: var(--link); text-decoration: underline; }
 .post-date, .post-tags { color: var(--soft); font-size: .875rem; }
 .post-copy h3 { font: 400 2rem/1.2 var(--serif); margin: .4rem 0 .65rem; }
 .post-copy h3 a { color: var(--ink); text-decoration-color: var(--rule); }
