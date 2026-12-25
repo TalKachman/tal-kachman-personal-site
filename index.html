@@ -10,12 +10,12 @@
   <link rel="alternate" type="application/rss+xml" title="Tal Kachman — Blog" href="https://talkachman.com/rss.xml" />
   <script src="scripts/theme.js"></script>
   <link rel="stylesheet" href="styles/folio.css" />
+  <link rel="stylesheet" href="styles/home.css" />
 </head>
 
 <body>
-  <div class="folio">
-    <header class="masthead">
-      <h1 class="signature">Tal Kachman</h1>
+  <header class="valley">
+    <div class="masthead">
       <nav aria-label="Main">
         <a href="index.html" aria-current="page">Home</a>
         <a href="blog.html">Blog</a>
@@ -23,20 +23,78 @@
         <a href="photography/index.html">Gallery</a>
         <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden></button>
       </nav>
-    </header>
+    </div>
+    <div class="title">
+      <h1>Tal Kachman</h1>
+      <p>Lesser adventures of a curious mind</p>
+    </div>
+  </header>
 
-    <main class="cover">
-      <div class="frontispiece">
-        <p class="cover-line">Lesser adventures <i>of a curious mind</i></p>
-        <figure>
-          <picture>
-            <source type="image/webp" srcset="assets/photos/misc/hammock-768.webp 768w, assets/photos/misc/hammock-1600.webp 1600w"
-              sizes="(max-width: 46rem) calc(100vw - 2.5rem), (max-width: 52rem) calc(100vw - 6rem), 46rem">
-            <img src="assets/photos/misc/profile1.JPG" alt="A hammock suspended between trees in the forest" width="4272" height="2848" fetchpriority="high">
-          </picture>
-          <figcaption>Somewhere off the main route</figcaption>
-        </figure>
+  <div class="folio home">
+    <main>
+      <div class="subjects" role="group" aria-label="Filter by subject" hidden>
+        <button type="button" data-subject="all" aria-pressed="true">All</button>
+        <button type="button" data-subject="photography" aria-pressed="false">Photography</button>
+        <button type="button" data-subject="science" aria-pressed="false">Science</button>
+        <button type="button" data-subject="personal" aria-pressed="false">Personal</button>
       </div>
+
+      <ul class="collection">
+        <li data-topic="science">
+          <a href="papers-that-influenced-me.html">
+            Papers That Influenced Me
+            <span class="print">
+              <img src="assets/prints/reading.webp" width="764" height="508" alt="">
+              <span class="preview">A running list of the papers that influenced me.</span>
+            </span>
+          </a>
+        </li>
+        <li data-topic="photography">
+          <a href="photography/index.html">
+            Field Coordinates
+            <span class="print">
+              <img src="assets/prints/camera.webp" width="870" height="580" alt="">
+              <span class="preview">Photographs from walks, wrong turns, long tables, late trains, and places I still cannot pronounce.</span>
+            </span>
+          </a>
+        </li>
+        <li data-topic="photography">
+          <a href="photography/map.html">
+            Atlas
+            <span class="print">
+              <img src="assets/prints/atlas.webp" width="764" height="508" alt="">
+              <span class="preview">Amsterdam, Lisbon, Tokyo, New York, Shanghai</span>
+            </span>
+          </a>
+        </li>
+        <li data-topic="personal">
+          <a href="https://lichess.org/@/Hawkins_entropy">
+            Lichess
+            <span class="print">
+              <img src="assets/prints/chess.webp" width="764" height="508" loading="lazy" alt="">
+              <span class="preview">Hawkins_entropy</span>
+            </span>
+          </a>
+        </li>
+        <li data-topic="personal">
+          <a href="about.html">
+            About
+            <span class="print">
+              <img src="assets/prints/hammock.webp" width="870" height="580" loading="lazy" alt="">
+              <img class="preview" src="assets/photos/misc/hammock-768.webp" width="768" height="512" loading="lazy" alt="">
+            </span>
+          </a>
+        </li>
+        <li data-topic="science">
+          <a href="https://cerebrnita.com">
+            Cerebrnita
+            <span class="print">
+              <img src="assets/prints/lab.webp" width="764" height="508" loading="lazy" alt="">
+              <span class="preview">Chemistry, Mathematics and computer science.</span>
+            </span>
+          </a>
+        </li>
+      </ul>
 
       <div class="opening">
         <p class="prose">
@@ -61,6 +119,7 @@
       <code class="contact">echo ubmlbdinbo@dfsfcsojub.dpn | tr '[b-{]' '[a-z]'</code>
     </footer>
   </div>
+  <script src="scripts/home.js"></script>
   <script src="scripts/analytics.js"></script>
 </body>
 
