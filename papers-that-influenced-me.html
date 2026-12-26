@@ -9,32 +9,28 @@
   <link rel="canonical" href="https://talkachman.com/papers-that-influenced-me.html" />
   <link rel="alternate" type="application/rss+xml" title="Tal Kachman — Blog" href="https://talkachman.com/rss.xml" />
   <script src="scripts/theme.js"></script>
-  <link rel="stylesheet" href="styles/style.css" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400&display=swap"
-    rel="stylesheet">
+  <link rel="stylesheet" href="styles/folio.css" />
 </head>
 
 <body>
-  <div class="container">
-    <header>
-      <nav>
-        <a href="/">Home</a>
-        <a href="blog.html">Blog</a>
+  <div class="folio">
+    <header class="masthead">
+      <a href="index.html" class="signature">Tal Kachman</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="blog.html" aria-current="location">Blog</a>
         <a href="about.html">About</a>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">Theme</button>
+        <a href="cabinet.html">Cabinet</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden></button>
       </nav>
     </header>
 
-    <main class="page-stack">
-      <section class="page-intro">
-        <span class="section-label">Reading</span>
-        <h1>Papers That Influenced Me</h1>
-      </section>
+    <main class="interior">
+      <h1>Papers That Influenced Me</h1>
 
       <div class="papers-content">
-        <section class="paper-discipline">
-          <h2>Physics</h2>
+        <section class="index-row">
+          <h2 class="index-label">Physics</h2>
           <ul class="paper-list">
             <li>
               <a href="https://www.science.org/doi/10.1126/science.177.4047.393">More Is Different</a>
@@ -45,8 +41,8 @@
           </ul>
         </section>
 
-        <section class="paper-discipline">
-          <h2>Computer Science</h2>
+        <section class="index-row">
+          <h2 class="index-label">Computer Science</h2>
           <ul class="paper-list">
             <li>
               <a href="https://perso.ens-lyon.fr/aurelien.alvarez/PDF/Turing_on-computable-numbers_1936.pdf">On Computable Numbers, with an Application to the Entscheidungsproblem</a>
@@ -63,8 +59,8 @@
           </ul>
         </section>
 
-        <section class="paper-discipline">
-          <h2>Math</h2>
+        <section class="index-row">
+          <h2 class="index-label">Math</h2>
           <ul class="paper-list">
             <li>
               <a href="https://projecteuclid.org/journalArticle/Download?urlId=10.1214%2Fss%2F1009213726">Statistical Modeling: The Two Cultures</a>
@@ -73,11 +69,9 @@
         </section>
       </div>
     </main>
-    <footer>
-      <div class="footer-content">
-        <span class="location">Second star from the right, straight till morning</span>
-        <span class="contact">echo ubm.lbdinbo@sv.om| tr '[b-{]' '[a-z]'</span>
-      </div>
+    <footer class="colophon">
+      <span class="location">Second star from the right, straight till morning</span>
+      <code class="contact">echo ubmlbdinbo@dfsfcsojub.dpn | tr '[b-{]' '[a-z]'</code>
     </footer>
   </div>
   <script src="scripts/analytics.js"></script>

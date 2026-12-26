@@ -9,58 +9,165 @@
   <link rel="canonical" href="https://talkachman.com/" />
   <link rel="alternate" type="application/rss+xml" title="Tal Kachman — Blog" href="https://talkachman.com/rss.xml" />
   <script src="scripts/theme.js"></script>
-  <link rel="stylesheet" href="styles/style.css" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400&display=swap"
-    rel="stylesheet">
+  <link rel="stylesheet" href="styles/folio.css" />
+  <link rel="stylesheet" href="styles/home.css" />
 </head>
 
 <body>
-  <div class="container home-container">
-    <header>
-      <nav>
-        <a href="/" class="active">Home</a>
+  <div class="valley">
+    <header class="masthead">
+      <h1 class="signature">Tal Kachman</h1>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
         <a href="blog.html">Blog</a>
         <a href="about.html">About</a>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">Theme</button>
+        <a href="cabinet.html">Cabinet</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden></button>
       </nav>
     </header>
 
-    <main class="landing">
-      <div class="landing-content">
-        <div class="landing-copy">
-          <h1>Tal Kachman</h1>
-          <p class="intro">Lesser adventures of a curious mind</p>
-          <div class="divider"></div>
-
-          <p class="prose">
-            Most days, I try and teach machines to argue and play games. Sometimes I argue back with them
-            to try and understand chemistry.
-            When not in fornt of a screen, I try and chase pins on maps clean plates, and take photos on 
-            bytes in places I can't always pronounce.
-          </p>
-
-          <p class="secondary">
-            Personal website and unrelated to work. For academic work go checkout the awesome people at <a href="https://cerebrnita.com">cerebrnita.com</a>.
-          </p>
-
-          <a class="rss-link" href="rss.xml" rel="alternate" type="application/rss+xml" aria-label="Subscribe to the site via RSS">RSS</a>
-        </div>
-
-        <figure class="landing-image">
-          <img src="assets/photos/misc/profile1.JPG" alt="A hammock suspended between trees in the forest" width="1920" height="1280">
-          <figcaption>Somewhere off the main route</figcaption>
-        </figure>
+    <main class="letter">
+      <p class="title">Lesser adventures <i>of a curious mind</i></p>
+      <div class="prose">
+        <p>Most days, I try and teach machines to argue and play games. Sometimes I argue back with them
+          to try and understand chemistry.</p>
+        <p>When not in fornt of a screen, I try and chase <span>pins on maps</span> clean plates, and <span>take photos</span> on
+          bytes in places I can't always pronounce.</p>
       </div>
     </main>
-
-    <footer>
-      <div class="footer-content">
-        <span class="location">Second star from the right, straight till morning</span>
-        <span class="contact">echo ubm.lbdinbo@sv.om| tr '[b-{]' '[a-z]'</span>
+    <div role="img" aria-label="In a panda hoodie and jeans, Tal studies a parchment map of Neverland from his hammock. His backpack, books, laptop and camera rest below. Landmarks from the cities he has lived in, including MIT's Great Dome seen from Killian Court, lead across the valley to a telescope pointing at a neural network of stars." aria-describedby="print-details">
+      <span id="print-details" hidden>Alpha-pinene hides in the pine branches. To the left of the balloon, stars trace a Feynman diagram. The laptop shows a limit order book. A fractional Brownian path traces the distant ridge above the Golden Gate Bridge.</span>
+      <div class="flight">
+        <img class="balloon" src="assets/air/balloon.webp" width="322" height="414" alt="">
       </div>
+      <svg class="etchings" viewBox="0 0 2172 724" fill="currentColor" aria-hidden="true">
+        <g id="lunar" transform="translate(1873 154) rotate(18)" hidden>
+          <circle r="25" fill="#01071b"/>
+          <path fill="#f6e7c9"/>
+        </g>
+        <g class="guiding-stars" fill="var(--ink)">
+          <g transform="translate(1756 171)">
+            <path d="M0 -11 1.6 -2 8 0 1.6 2 0 11 -1.6 2 -8 0 -1.6 -2Z"/>
+          </g>
+          <g transform="translate(1816 124) scale(.64)">
+            <path d="M0 -11 1.6 -2 8 0 1.6 2 0 11 -1.6 2 -8 0 -1.6 -2Z"/>
+          </g>
+        </g>
+        <g class="shutter">
+          <path d="M1889 332Q1913 356 1912 425L1924 425Q1925 361 1889 332" fill="#080f21"/>
+          <path d="M1889 332Q1925 361 1924 425" stroke="currentColor" stroke-width="1.6" fill="none"/>
+        </g>
+
+        <!-- Alpha-pinene, CC1=CCC2CC1C2(C)C, between the pine boughs. -->
+        <g transform="translate(224 234) rotate(-8) scale(.9)" opacity=".78">
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"
+            d="M-18 -31 -9 -16 -18 0 -9 16 9 16 0 0 9 -16 -9 -16
+               M-6 -12 -13 0 M9 -16 18 0 9 16 M33 -9 18 0 33 9"/>
+          <circle cx="-18" cy="-31" r="2.2"/><circle cx="33" cy="-9" r="2.2"/><circle cx="33" cy="9" r="2.2"/>
+        </g>
+
+        <!-- Single-photon exchange, with a star at each interaction vertex. -->
+        <g transform="translate(942 370) rotate(-14)">
+          <path fill="none" stroke="currentColor" stroke-opacity=".58" stroke-width="1.4" stroke-dasharray="3 3"
+            d="M-68 31 -32 0 -69 -28 M72 26 32 0 66 -33"/>
+          <path fill="none" stroke="currentColor" stroke-width="1.35" stroke-opacity=".8"
+            d="M-32 0 q4 10 8 0 t8 0 8 0 8 0 8 0 8 0 8 0 8 0"/>
+          <path d="M-54 15l7 -2 -3 7Z M-52 -11l-2 -6 7 1Z M55 11l-7 -1 4 6Z M47 -20l7 -1 -2 7Z"/>
+          <circle cx="-69" cy="-28" r="2.6"/><circle cx="-68" cy="31" r="2"/>
+          <circle cx="-32" r="3.2"/><circle cx="32" r="3"/>
+          <circle cx="66" cy="-33" r="2.2"/><circle cx="72" cy="26" r="2.7"/>
+        </g>
+
+        <!-- Cumulative bid and ask depth, projected onto the laptop screen. -->
+        <g transform="matrix(1 -.06 .21 1 223 631)" stroke-linejoin="round">
+          <path fill="#0e213c" d="M0 0H58V42H0Z"/>
+          <path stroke="#8495ae" stroke-opacity=".46" d="M0 10H58M0 20H58M0 30H58M14 0V41M29 0V41M44 0V41"/>
+          <path fill="#488099" fill-opacity=".7" stroke="#ace4ef" stroke-width="1.8"
+            d="M1 5H5V14H10V18H16V27H20V31H25V36H27V41H1"/>
+          <path fill="#a75640" fill-opacity=".65" stroke="#ffc29a" stroke-width="1.8"
+            d="M57 4H55V11H51V15H45V24H40V29H34V35H31V41H57"/>
+        </g>
+
+        <!-- Retain the original engraving until the day's ridge is ready. -->
+        <g id="ridge">
+        <polyline fill="none" stroke="currentColor" stroke-width="1.6" stroke-opacity=".38" stroke-linejoin="round"
+          points="970,579 973,575 976,571 978,567 981,563 984,563 987,563 990,559 992,557 995,560
+            998,561 1001,560 1004,560 1006,562 1009,562 1012,561 1015,557 1018,552 1020,552 1023,548
+            1026,546 1029,548 1032,548 1034,544 1037,537 1040,539 1043,541 1046,545 1048,547 1051,544
+            1054,548 1057,551 1060,555 1062,552 1065,551 1068,551 1071,552 1074,552 1076,552 1079,549
+            1082,552 1085,555 1088,552 1090,551 1093,554 1096,553 1099,549 1102,547 1104,548 1107,546
+            1110,548 1113,548 1116,545 1118,544 1121,547 1124,550 1127,549 1130,552 1132,551 1135,549
+            1138,548 1141,552 1144,555 1146,561 1149,561 1152,563 1155,562 1158,562 1160,562 1163,564
+            1166,557 1169,554 1172,552 1174,548 1177,549 1180,547 1183,542 1186,538 1188,533 1191,531
+            1194,530 1197,529 1200,526 1202,523 1205,521 1208,519 1211,519 1214,516 1216,518 1219,520
+            1222,522 1225,522 1228,523 1230,525 1233,524 1236,527 1239,527 1242,529 1244,529 1247,530
+            1250,532 1253,535 1256,536 1258,537 1261,535 1264,538 1267,539 1270,544 1272,544 1275,545
+            1278,538 1281,539 1284,539 1286,545 1289,545 1292,549 1295,550 1298,549 1300,554 1303,551
+            1306,549 1309,552 1312,552 1314,554 1317,554 1320,555 1323,555 1326,555 1328,558 1331,558
+            1334,559 1337,559 1340,558"/>
+        <path opacity=".16" d="
+          M992 557l-6 10 -7 6 10 -4 4 -8 7 4Z
+          M1037 537l-5 12 -9 5 -2 6 -16 12 19 -9 10 -12 1 -7 7 9 17 9 -15 -13Z
+          M1079 549l-6 8 -10 4 13 -2Z M1118 544l-15 14 -14 6 14 -3 12 -8 -1 7 7 -9Z
+          M1214 516l-16 17 -8 3 -13 16 -16 17 24 -16 10 -12 6 1 8 -11 2 6 5 -15 13 9Z
+          M1233 524l5 12 20 11 -12 -10 -5 -2Z M1278 538l-8 16 -18 9 21 -6 8 -12Z"/>
+        <path fill="none" stroke="currentColor" stroke-opacity=".24" stroke-width="1.3"
+          d="M1037 546l-5 10 -13 11 M1024 551l-15 17 M1042 556l7 4 7 1 10 6 M1110 551l-18 10
+             M1118 555l-11 9 -21 7 M1126 555l11 7 6 8 M1206 523l-11 10 -6 1 -9 13
+             M1214 533l-10 12 -5 0 -12 10 -12 5 M1217 526l8 13 20 10 M1220 528l11 9
+             M1240 529l16 11 M1261 539l-6 8 -16 9 M1278 552l-5 7 -13 3"/>
+
+        </g>
+
+        <g transform="translate(1607 256) rotate(23 60 55)">
+          <path fill="none" stroke="currentColor" stroke-opacity=".45" stroke-dasharray="3 3"
+            d="M21 27 60 13 21 55 60 41 21 83 60 69 21 27 60 97 21 55 60 69
+               M21 27 60 41 99 34 60 69 99 76 60 97 99 34 60 13 99 76 60 41
+               M21 83 60 13 M21 83 60 97"/>
+          <!-- A second set of bonds briefly brings out the six-star ring. -->
+          <path class="bonds" fill="none" stroke="currentColor" stroke-width="1.45"
+            d="M21 27 60 13 99 34 99 76 60 97 21 83Z M28 32 59 21 M92 38V72 M58 89 28 78"/>
+          <circle cx="21" cy="27" r="2.5"/><circle cx="21" cy="55" r="3"/><circle cx="21" cy="83" r="2"/>
+          <circle cx="60" cy="13" r="2"/><circle cx="60" cy="41" r="2.5"/>
+          <circle cx="60" cy="69" r="2"/><circle cx="60" cy="97" r="3"/>
+          <circle cx="99" cy="34" r="3"/><circle cx="99" cy="76" r="2"/>
+        </g>
+      </svg>
+    </div>
+    <nav class="landmarks" aria-label="In the illustration">
+      <a style="--x:1756;--y:171;--w:55;--h:55" href="http://stage.co.il/" aria-label="Second star from the right, stage.co.il" rel="noreferrer"></a>
+      <a style="--x:1893;--y:409;--w:191;--h:154" href="cabinet.html" aria-label="Telescope: Cabinet of Curiosities"></a>
+      <a style="--x:386;--y:672;--w:128;--h:68" href="papers-that-influenced-me.html" aria-label="Books: Papers That Influenced Me"></a>
+      <a style="--x:274;--y:666;--w:94;--h:107" href="cabinet.html#market" aria-label="Laptop: The market"></a>
+      <a style="--x:605;--y:317;--w:68;--h:49" href="blog.html" id="plane" aria-label="Paper airplane: a random discovery"></a>
+      <a style="--x:497;--y:602;--w:93;--h:104" href="about.html#tel-aviv" aria-label="Tel Aviv"></a>
+      <a style="--x:638;--y:588;--w:145;--h:124" href="about.html#haifa" aria-label="Haifa"></a>
+      <a style="--x:851;--y:630;--w:121;--h:82" href="about.html#boston" aria-label="Boston: MIT, Killian Court"></a>
+      <a style="--x:950;--y:591;--w:73;--h:132" href="about.html#nyc" aria-label="New York"></a>
+      <a style="--x:1165;--y:632;--w:213;--h:81" href="about.html#san-francisco" aria-label="San Francisco"></a>
+      <a style="--x:1380;--y:622;--w:131;--h:120" href="about.html#london" aria-label="London"></a>
+      <a style="--x:1597;--y:589;--w:85;--h:140" href="about.html#shanghai" aria-label="Shanghai"></a>
+      <a style="--x:1800;--y:649;--w:149;--h:89" href="about.html#nijmegen" aria-label="Nijmegen"></a>
+      <a style="--x:1954;--y:618;--w:91;--h:112" href="about.html#amsterdam" aria-label="Amsterdam"></a>
+    </nav>
+  </div>
+
+  <div class="folio home">
+    <aside class="margin-note">
+      <p>
+        Personal website and unrelated to work. For academic work go checkout the awesome people at <a href="https://cerebrnita.com">cerebrnita.com</a>.
+      </p>
+      <a href="rss.xml" rel="alternate" type="application/rss+xml" aria-label="Subscribe to the site via RSS">RSS</a>
+    </aside>
+
+    <footer class="colophon">
+      <span class="location">Second star from the right, straight till morning</span>
+      <code class="contact">echo ubmlbdinbo@dfsfcsojub.dpn | tr '[b-{]' '[a-z]'</code>
     </footer>
   </div>
+  <script src="scripts/vendor/suncalc.js"></script>
+  <script src="scripts/terrain.js"></script>
+  <script src="scripts/landscape.js"></script>
   <script src="scripts/analytics.js"></script>
 </body>
 

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cabinet of Curiosities | Tal Kachman</title>
+  <link rel="canonical" href="https://talkachman.com/cabinet.html" />
+  <script src="scripts/theme.js"></script>
+  <link rel="stylesheet" href="styles/folio.css" />
+  <link rel="stylesheet" href="styles/cabinet.css" />
+</head>
+<body>
+  <div class="folio">
+    <header class="masthead">
+      <a class="signature" href="index.html">Tal Kachman</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="cabinet.html" aria-current="page">Cabinet</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden></button>
+      </nav>
+    </header>
+
+    <main class="interior cabinet">
+      <h1>Cabinet <i>of Curiosities</i></h1>
+      <nav class="studies" aria-label="Experiments">
+        <a href="#mountains">Mountains</a>
+        <a href="#market">The market</a>
+        <a href="#machines">Machines arguing</a>
+        <a href="#walk">Random walk</a>
+        <a href="#evolution">MAP-Elites</a>
+      </nav>
+
+      <div id="experiment" hidden>
+        <div class="plate">
+          <canvas role="img"></canvas>
+          <img src="assets/air/balloon.webp" class="aerostat" width="322" height="414" alt="" hidden>
+        </div>
+        <div class="controls">
+          <div class="parameter"><label for="parameter"></label> <output for="parameter"></output>
+            <input type="range" id="parameter">
+          </div>
+          <div class="transport">
+            <button type="button" id="play" title="Play" aria-label="Play"></button>
+            <button type="button" id="step" title="Advance one step" aria-label="Advance one step"></button>
+            <button type="button" id="shuffle" title="New landscape" aria-label="New landscape"></button>
+            <button type="button" id="reset" title="Reset" aria-label="Reset"></button>
+          </div>
+        </div>
+      </div>
+
+      <div id="archive" hidden>
+        <div class="proof" role="img"></div>
+        <div class="controls">
+          <label>Layout <select id="layout"><option>Shelf</option><option>Spread</option><option>Ledger</option></select></label>
+          <label>Title <select id="align"><option>Left</option><option selected>Center</option><option>Right</option></select></label>
+          <label>Balloon <select id="scale"><option>Quiet</option><option selected>Bold</option></select></label>
+        </div>
+      </div>
+
+      <div class="notes">
+        <p data-note="mountains">Two ridges can share the same foothills and almost nothing in between. The Hurst exponent changes the memory of each step. Above one half, a climb tends to lead to another climb. Below it, the next step tends to undo the last.</p>
+        <p data-note="market">The gap between what someone will pay and what someone will accept is the spread. Each stair counts orders waiting at one price. In this little market, a trade happens only when the two sides meet.</p>
+        <p data-note="machines">One machine gets a point for agreeing. The other gets a point for disagreeing. Both try to predict the other from past choices. A longer memory can be an advantage, right up to the moment the opponent changes its mind.</p>
+        <p data-note="walk">A crowd sets off from a single point. Each walker chooses a fresh direction at every step. With no preferred direction, the center barely moves, but the distance from home keeps growing on average.</p>
+        <p data-note="evolution">An earlier version of this site started with 24,000 layout trials. MAP-Elites kept the strongest candidate in each of 18 families. A quiet, off-center composition never had to beat a bold, centered one to survive.</p>
+      </div>
+    </main>
+
+    <footer class="colophon">
+      <span class="location">Second star from the right, straight till morning</span>
+      <code class="contact">echo ubmlbdinbo@dfsfcsojub.dpn | tr '[b-{]' '[a-z]'</code>
+    </footer>
+  </div>
+  <script src="scripts/terrain.js"></script>
+  <script src="scripts/studies.js"></script>
+  <script src="scripts/cabinet.js"></script>
+  <script src="scripts/analytics.js"></script>
+</body>
+</html>

@@ -1,7 +1,6 @@
 (() => {
   const storageKey = 'tal-kachman-theme';
   const root = document.documentElement;
-  const systemPreference = window.matchMedia('(prefers-color-scheme: light)');
 
   function readStoredTheme() {
     try {
@@ -12,14 +11,11 @@
     }
   }
 
-  function preferredTheme() {
-    return readStoredTheme() || (systemPreference.matches ? 'light' : 'dark');
-  }
-
   function updateToggle(toggle) {
     const currentTheme = root.dataset.theme;
     const nextTheme = currentTheme === 'light' ? 'dark' : 'light';
-    toggle.textContent = nextTheme === 'light' ? 'Light' : 'Dark';
+    toggle.hidden = false;
+    toggle.title = `Switch to ${nextTheme} theme`;
     toggle.setAttribute('aria-label', `Switch to ${nextTheme} theme`);
   }
 
@@ -37,7 +33,7 @@
     document.querySelectorAll('[data-theme-toggle]').forEach(updateToggle);
   }
 
-  applyTheme(preferredTheme());
+  applyTheme(readStoredTheme() || 'dark');
 
   document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('[data-theme-toggle]').forEach((toggle) => {
@@ -46,9 +42,5 @@
         applyTheme(root.dataset.theme === 'light' ? 'dark' : 'light', true);
       });
     });
-  });
-
-  systemPreference.addEventListener('change', () => {
-    if (!readStoredTheme()) applyTheme(preferredTheme());
   });
 })();
